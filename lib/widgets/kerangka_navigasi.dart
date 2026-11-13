@@ -4,11 +4,13 @@ import 'package:provider/provider.dart';
 
 import '../state/tugas_model.dart';
 
+/// Menyediakan navigasi utama dan badge jumlah tugas aktif.
 class KerangkaNavigasi extends StatelessWidget {
   const KerangkaNavigasi({required this.navigationShell, super.key});
 
   final StatefulNavigationShell navigationShell;
 
+  /// Menampilkan cabang navigasi, destinasi, dan tombol tambah.
   @override
   Widget build(BuildContext context) {
     final jumlah = context.select((TugasModel model) => model.jumlahAktif);
@@ -41,3 +43,4 @@ class KerangkaNavigasi extends StatelessWidget {
     );
   }
 }
+

@@ -3,9 +3,11 @@ import 'package:provider/provider.dart';
 
 import '../state/tugas_model.dart';
 
+/// Menampilkan ringkasan jumlah dan persentase tugas.
 class HalamanStatistik extends StatelessWidget {
   const HalamanStatistik({super.key});
 
+  /// Membaca statistik bersama dan menyajikan ringkasan visual.
   @override
   Widget build(BuildContext context) {
     final tugas = context.watch<TugasModel>();
@@ -31,6 +33,7 @@ class HalamanStatistik extends StatelessWidget {
     );
   }
 
+  /// Membuat satu baris nilai statistik.
   Widget _barisStatistik(String label, int nilai) {
     return ListTile(
       contentPadding: EdgeInsets.zero,
@@ -39,3 +42,4 @@ class HalamanStatistik extends StatelessWidget {
     );
   }
 }
+

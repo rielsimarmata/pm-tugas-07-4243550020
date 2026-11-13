@@ -5,13 +5,16 @@ import 'package:provider/provider.dart';
 
 import '../state/tugas_model.dart';
 
+/// Menyediakan formulir untuk menambahkan tugas baru.
 class HalamanTambah extends StatefulWidget {
   const HalamanTambah({super.key});
 
+  /// Membuat state formulir dan tenggat sementara.
   @override
   State<HalamanTambah> createState() => _HalamanTambahState();
 }
 
+/// Mengelola input formulir dan tanggal tenggat secara lokal.
 class _HalamanTambahState extends State<HalamanTambah> {
   final _formKey = GlobalKey<FormState>();
   late final TextEditingController _judulController;
@@ -20,6 +23,7 @@ class _HalamanTambahState extends State<HalamanTambah> {
   String? _errorTenggat;
 
   @override
+  /// Menyiapkan controller saat state formulir dibuat.
   void initState() {
     super.initState();
     _judulController = TextEditingController();
@@ -27,12 +31,14 @@ class _HalamanTambahState extends State<HalamanTambah> {
   }
 
   @override
+  /// Melepas controller saat state formulir tidak lagi digunakan.
   void dispose() {
     _judulController.dispose();
     _mataKuliahController.dispose();
     super.dispose();
   }
 
+  /// Memilih tanggal tenggat dan memperbarui state jika masih terpasang.
   Future<void> _pilihTenggat() async {
     final sekarang = DateTime.now();
     final tanggal = await showDatePicker(
@@ -50,6 +56,7 @@ class _HalamanTambahState extends State<HalamanTambah> {
     }
   }
 
+  /// Memvalidasi formulir, menambah tugas, lalu kembali ke halaman sebelumnya.
   void _simpan() {
     final valid = _formKey.currentState?.validate() ?? false;
     if (!valid) return;
@@ -67,6 +74,7 @@ class _HalamanTambahState extends State<HalamanTambah> {
   }
 
   @override
+  /// Menampilkan kolom formulir dan pemilih tanggal.
   Widget build(BuildContext context) {
     final formatTanggal = DateFormat('d MMM yyyy');
     return Scaffold(
@@ -133,3 +141,4 @@ class _HalamanTambahState extends State<HalamanTambah> {
     );
   }
 }
+

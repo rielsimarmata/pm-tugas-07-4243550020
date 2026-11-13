@@ -5,18 +5,23 @@ import 'package:provider/provider.dart';
 import '../models/tugas_kuliah.dart';
 import '../state/tugas_model.dart';
 
+/// Pilihan filter lokal untuk daftar tugas.
 enum FilterTugas { semua, aktif, selesai }
 
+/// Menampilkan tugas dengan filter yang hanya berlaku pada halaman ini.
 class HalamanDaftar extends StatefulWidget {
   const HalamanDaftar({super.key});
 
+  /// Membuat state lokal untuk pilihan filter.
   @override
   State<HalamanDaftar> createState() => _HalamanDaftarState();
 }
 
+/// Menyimpan filter sementara dan menyusun tampilan daftar tugas.
 class _HalamanDaftarState extends State<HalamanDaftar> {
   FilterTugas _filter = FilterTugas.semua;
 
+  /// Menyaring dan mengurutkan tugas berdasarkan pilihan lokal.
   @override
   Widget build(BuildContext context) {
     final semuaTugas = context.watch<TugasModel>().daftar;
@@ -57,6 +62,7 @@ class _HalamanDaftarState extends State<HalamanDaftar> {
     );
   }
 
+  /// Membuat chip untuk memilih filter daftar.
   FilterChip _filterChip(String label, FilterTugas filter) {
     return FilterChip(
       label: Text(label),
@@ -65,6 +71,7 @@ class _HalamanDaftarState extends State<HalamanDaftar> {
     );
   }
 
+  /// Membuat satu baris tugas beserta aksi selesai dan hapus.
   Widget _itemTugas(BuildContext context, TugasKuliah tugas) {
     final formatTanggal = DateFormat('d MMM yyyy');
     return ListTile(
@@ -90,3 +97,4 @@ class _HalamanDaftarState extends State<HalamanDaftar> {
     );
   }
 }
+

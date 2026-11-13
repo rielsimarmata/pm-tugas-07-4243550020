@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'router/app_router.dart';
 import 'state/tugas_model.dart';
 
+/// Menjalankan aplikasi dengan state tugas yang tersedia di seluruh halaman.
 void main() {
   runApp(
     ChangeNotifierProvider(
@@ -13,9 +14,11 @@ void main() {
   );
 }
 
+/// Mengatur tema aplikasi dan router utama.
 class PlannerApp extends StatelessWidget {
   const PlannerApp({super.key});
 
+  /// Membuat konfigurasi Material 3 dan memasang router.
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
@@ -28,3 +31,4 @@ class PlannerApp extends StatelessWidget {
     );
   }
 }
+
