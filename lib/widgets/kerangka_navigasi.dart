@@ -1,0 +1,43 @@
+﻿import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+
+import '../state/tugas_model.dart';
+
+class KerangkaNavigasi extends StatelessWidget {
+  const KerangkaNavigasi({required this.navigationShell, super.key});
+
+  final StatefulNavigationShell navigationShell;
+
+  @override
+  Widget build(BuildContext context) {
+    final jumlah = context.select((TugasModel model) => model.jumlahAktif);
+
+    return Scaffold(
+      body: navigationShell,
+      floatingActionButton: FloatingActionButton(
+        onPressed: () => context.push('/tambah'),
+        tooltip: 'Tambah tugas',
+        child: const Icon(Icons.add),
+      ),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: navigationShell.currentIndex,
+        onDestinationSelected: navigationShell.goBranch,
+        destinations: [
+          NavigationDestination(
+            icon: Badge.count(
+              count: jumlah,
+              isLabelVisible: jumlah > 0,
+              child: const Icon(Icons.task_alt),
+            ),
+            label: 'Tugas',
+          ),
+          const NavigationDestination(
+            icon: Icon(Icons.insights),
+            label: 'Statistik',
+          ),
+        ],
+      ),
+    );
+  }
+}
