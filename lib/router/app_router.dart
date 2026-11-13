@@ -5,7 +5,7 @@ import '../screens/halaman_statistik.dart';
 import '../screens/halaman_tambah.dart';
 import '../widgets/kerangka_navigasi.dart';
 
-/// Mengatur navigasi shell dan halaman tambah tugas.
+/// Menyediakan route untuk shell utama dan form tambah tugas.
 final GoRouter appRouter = GoRouter(
   routes: [
     StatefulShellRoute.indexedStack(

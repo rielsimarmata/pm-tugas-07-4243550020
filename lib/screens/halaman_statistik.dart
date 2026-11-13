@@ -5,6 +5,7 @@ import '../state/tugas_model.dart';
 
 /// Menampilkan ringkasan jumlah dan persentase tugas.
 class HalamanStatistik extends StatelessWidget {
+  /// Membuat halaman ringkasan statistik.
   const HalamanStatistik({super.key});
 
   /// Membaca statistik bersama dan menyajikan ringkasan visual.

@@ -6,6 +6,7 @@ import '../state/tugas_model.dart';
 
 /// Menyediakan navigasi utama dan badge jumlah tugas aktif.
 class KerangkaNavigasi extends StatelessWidget {
+  /// Membuat kerangka dari cabang navigasi aktif.
   const KerangkaNavigasi({required this.navigationShell, super.key});
 
   final StatefulNavigationShell navigationShell;

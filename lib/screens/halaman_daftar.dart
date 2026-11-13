@@ -10,6 +10,7 @@ enum FilterTugas { semua, aktif, selesai }
 
 /// Menampilkan tugas dengan filter yang hanya berlaku pada halaman ini.
 class HalamanDaftar extends StatefulWidget {
+  /// Membuat halaman daftar tugas.
   const HalamanDaftar({super.key});
 
   /// Membuat state lokal untuk pilihan filter.

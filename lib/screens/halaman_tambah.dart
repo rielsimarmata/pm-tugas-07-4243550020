@@ -7,6 +7,7 @@ import '../state/tugas_model.dart';
 
 /// Menyediakan formulir untuk menambahkan tugas baru.
 class HalamanTambah extends StatefulWidget {
+  /// Membuat halaman formulir tugas.
   const HalamanTambah({super.key});
 
   /// Membuat state formulir dan tenggat sementara.

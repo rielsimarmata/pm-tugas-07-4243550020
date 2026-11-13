@@ -16,6 +16,7 @@ void main() {
 
 /// Mengatur tema aplikasi dan router utama.
 class PlannerApp extends StatelessWidget {
+  /// Membuat aplikasi planner.
   const PlannerApp({super.key});
 
   /// Membuat konfigurasi Material 3 dan memasang router.
