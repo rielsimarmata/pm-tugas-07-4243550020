@@ -2,14 +2,12 @@
 
 ## Identitas
 
-- **Nama:** <ISI NAMA SAYA>
+- **Nama:** Jhon Gabriel Simarmata
 - **NIM:** 4243550020
 - **Mata Kuliah:** Pemrograman Mobile (3KOM40215)
 - **Tugas:** Tugas Rutin 7
 
 ## Tangkapan Layar
-
-Saya akan mengisi gambar tangkapan layar sendiri.
 
 ![Halaman daftar tugas](docs/daftar.png)
 
@@ -48,3 +46,5 @@ Untuk state aplikasi, saya memilih Provider dengan TugasModel berbasis ChangeNot
 ## Pernyataan Penggunaan AI
 
 Sebagian kode dan dokumentasi dibuat dengan bantuan AI agent (VS Code) dan telah saya tinjau serta uji.
+
+
