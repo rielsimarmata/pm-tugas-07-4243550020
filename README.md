@@ -4,7 +4,7 @@
 
 - **Nama:** Jhon Gabriel Simarmata
 - **NIM:** 4243550020
-- **Mata Kuliah:** Pemrograman Mobile (3KOM40215)
+- **Mata Kuliah:** Pemrograman Mobile
 - **Tugas:** Tugas Rutin 7
 
 ## Tangkapan Layar
