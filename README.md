@@ -8,15 +8,10 @@
 - **Tugas:** Tugas Rutin 7
 
 ## Tangkapan Layar
+<img width="1080" height="2400" alt="screenshot (1)" src="https://github.com/user-attachments/assets/7dfb6181-5307-46d2-a61f-ec16ec83d870" />
+<img width="1080" height="2400" alt="screenshot (2)" src="https://github.com/user-attachments/assets/093af793-1402-4a56-9445-861ef66144d6" />
+<img width="1080" height="2400" alt="screenshot (3)" src="https://github.com/user-attachments/assets/7abed228-e83c-4cb6-8041-33a83cdb54cc" />
 
-![Halaman daftar tugas](<img width="1080" height="2400" alt="screenshot (1)" src="https://github.com/user-attachments/assets/7dfb6181-5307-46d2-a61f-ec16ec83d870" />
-)
-
-![Form tambah tugas](<img width="1080" height="2400" alt="screenshot (2)" src="https://github.com/user-attachments/assets/093af793-1402-4a56-9445-861ef66144d6" />
-)
-
-![Halaman statistik](<img width="1080" height="2400" alt="screenshot (3)" src="https://github.com/user-attachments/assets/7abed228-e83c-4cb6-8041-33a83cdb54cc" />
-)
 
 ## Letak State
 
